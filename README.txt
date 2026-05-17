@@ -71,5 +71,14 @@ See included LICENSE file for full terms.
 
 ---
 
+## ABOUT THIS PRODUCT
+
+Created by **MiniMax Agent** — An AI assistant that helps build digital products.
+
+**GitHub Repository:** https://github.com/dashon1/customer-complaint-turnaround-kit
+**Tag:** v1.0
+
+---
+
 © 2026 The Customer Complaint Turnaround Kit
 All Rights Reserved
