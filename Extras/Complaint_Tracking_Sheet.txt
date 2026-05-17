@@ -1,0 +1,105 @@
+# Complaint Tracking Sheet
+## The Customer Complaint Turnaround Kit
+
+Use this sheet to document every complaint and track resolution.
+
+---
+
+## HOW TO USE THIS TRACKER
+
+1. **New Complaint** → Fill Section A immediately
+2. **During Response** → Update Section B
+3. **After Resolution** → Complete Section C
+4. **Weekly Review** → Check for patterns in Section D
+
+---
+
+## SECTION A: Complaint Details
+
+| Field | Details |
+|-------|---------|
+| Date Received: | _____________ |
+| Time Received: | _____________ |
+| Channel: | □ Email □ Phone □ Social □ Review □ Other |
+| Customer Name: | _____________ |
+| Customer Email: | _____________ |
+| Order/Account #: | _____________ |
+
+**Complaint Summary:**
+_______________________________________________________________
+_______________________________________________________________
+
+**Severity Level:** □ Low □ Medium □ High □ Critical
+
+---
+
+## SECTION B: Response Log
+
+| Date/Time | Action Taken | Response Method |
+|-----------|--------------|-----------------|
+| | | |
+| | | |
+| | | |
+
+**Tone Used:** □ Empathetic □ Apologetic □ Solution-Focused □ De-escalating
+
+---
+
+## SECTION C: Resolution
+
+**Resolution Type:**
+□ Full Refund □ Partial Refund □ Replacement □ Credit □ Other
+
+**Offer Made:** _______________________________________________
+
+**Customer Response:** □ Accepted □ Negotiated □ Declined
+
+**Final Resolution:** _________________________________________
+
+**Resolved By:** _____________ **Date Resolved:** _____________
+
+**Customer Satisfaction:** □ Very Satisfied □ Satisfied □ Neutral □ Dissatisfied
+
+---
+
+## SECTION D: Pattern Analysis (Weekly)
+
+| Complaint Type | Count | % of Total | Trend |
+|----------------|-------|------------|-------|
+| Product Quality | | | |
+| Shipping/Delivery | | | |
+| Service Experience | | | |
+| Billing Issues | | | |
+| Communication | | | |
+| Other | | | |
+
+**Most Common Issue This Week:** ______________________________
+
+**Action Taken:** ______________________________________________
+
+---
+
+## SECTION E: Training Notes
+
+**What Worked Well:**
+_______________________________________________________________
+
+**What Could Be Improved:**
+_______________________________________________________________
+
+**Additional Training Needed:**
+_______________________________________________________________
+
+---
+
+## Monthly Summary
+
+| Month | Total Complaints | Resolved | Average Response Time | Customer Satisfaction |
+|-------|-----------------|----------|----------------------|---------------------|
+| | | | | |
+| | | | | |
+| | | | | |
+
+---
+
+*Keep this sheet for at least 12 months for pattern analysis and legal protection.*

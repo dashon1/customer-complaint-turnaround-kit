@@ -1,0 +1,176 @@
+# Retail & E-commerce Response Templates
+## BONUS - Industry-Specific Templates
+
+---
+
+## SITUATION 1: Wrong Item Shipped
+
+**Email Response:**
+> Dear [Customer Name],
+>
+> I'm so sorry that we sent you [wrong item] instead of [what they ordered]. This is completely our error, and I understand how frustrating it must be to receive the wrong product.
+>
+> Here's what I'm going to do for you:
+>
+> 1. Send you the correct item immediately at no additional cost
+> 2. Include a prepaid return label for the wrong item
+> 3. Add [discount/refund] to your account for the inconvenience
+>
+> You should receive the correct item within [timeframe]. I've personally flagged your order to ensure it goes out today.
+>
+> Please keep the wrong item as a token of our apology - no need to return it.
+>
+> Is there anything else I can help you with while we wait?
+>
+> Sincerely,
+> [Your Name]
+> [Title]
+> [Company Name]
+
+---
+
+## SITUATION 2: Damaged Product Received
+
+**Email Response:**
+> Dear [Customer Name],
+>
+> I'm truly sorry to hear that your order arrived damaged. This is absolutely not the experience you should have, and I'm deeply sorry for the frustration this has caused.
+>
+> To make this right immediately:
+>
+> ✓ I'm shipping a replacement out today
+> ✓ I'm including a full refund of your shipping costs
+> ✓ As an extra apology, here's [discount code] for your next order
+>
+> I've attached a prepaid return label for the damaged item - but please don't feel obligated to ship it back if it's difficult. We'll handle the insurance claim on our end.
+>
+> Please don't hesitate to reach out if there's anything else I can do for you.
+>
+> Warm regards,
+> [Your Name]
+
+---
+
+## SITUATION 3: Product Not as Described
+
+**Email Response:**
+> Dear [Customer Name],
+>
+> Thank you for bringing this to our attention. I can see how the product photos and description may have led to different expectations, and I'm sorry we didn't make the characteristics clearer.
+>
+> Let's resolve this:
+>
+> Option A: Full refund AND you keep the item
+> Option B: Exchange for the exact version you expected
+> Option C: Partial refund to account for the difference
+>
+> Which would you prefer? I'm here to make sure you walk away satisfied.
+>
+> Additionally, I've shared your feedback with our product team so we can update our listings to be more accurate. Feedback like yours helps us improve for all customers.
+>
+> Thank you for giving us the chance to make this right.
+>
+> Best,
+> [Your Name]
+
+---
+
+## SITUATION 4: Late Delivery
+
+**Email Response:**
+> Dear [Customer Name],
+>
+> I'm so sorry your order hasn't arrived yet. I know how disappointing it is to wait for something you're looking forward to, and this delay is not acceptable.
+>
+> Let me look into your order status right now...
+>
+> [After checking shipping info]
+>
+> I've found the issue: [explanation]. Here's what I'm doing:
+>
+> 1. Expedited shipping at no cost to you - arriving by [date]
+> 2. [Partial refund/discount on next order] for the wait
+> 3. I've notified our shipping partner about this delay
+>
+> If it doesn't arrive by [promised date], please reach out immediately and we'll make it right, guaranteed.
+>
+> Thank you for your patience.
+>
+> Best regards,
+> [Your Name]
+
+---
+
+## SITUATION 5: Item Out of Stock After Order
+
+**Email Response:**
+> Dear [Customer Name],
+>
+> I'm reaching out regarding your order #[order number]. Unfortunately, we're experiencing an unexpected shortage of [item name] that's affecting your shipment.
+>
+> I want to offer you two options:
+>
+> **Option 1: Wait for Restock**
+> Expected back in stock: [date]
+> We'll ship your complete order the moment it's available, and include a [discount/surprise] as thanks for your patience.
+>
+> **Option 2: Immediate Alternatives**
+> We can substitute with a similar item at a reduced price, or offer a full refund immediately.
+>
+> Please let me know which option works best for you, and I'll process it personally.
+>
+> I'm truly sorry for this inconvenience.
+>
+> Best,
+> [Your Name]
+
+---
+
+## SITUATION 6: Incorrect Billing
+
+**Email Response:**
+> Dear [Customer Name],
+>
+> Thank you for catching this billing discrepancy. You're absolutely right, and I apologize for the confusion.
+>
+> I've reviewed your account and confirmed the error. Here's what's being done:
+>
+> ✓ [Amount] is being refunded to your [payment method]
+> ✓ You should see this reflected within [timeframe]
+> ✓ A confirmation email has been sent to [email]
+>
+> To prevent this from happening again, I've flagged your account so our billing team reviews it.
+>
+> Thank you for keeping us accountable.
+>
+> Sincerely,
+> [Your Name]
+
+---
+
+## RETAIL-SPECIFIC PHRASES TO AVOID
+
+❌ "That's the vendor's fault"
+❌ "We can't control shipping"
+❌ "The photo is just representative"
+❌ "Check our return policy"
+❌ "That discount doesn't apply"
+
+✅ "I take full responsibility for this"
+✅ "Here's what I can do for you right now"
+✅ "Let me make this better immediately"
+✅ "How can I earn back your trust?"
+
+---
+
+## SERVICE RECOVERY SPECIFIC TO RETAIL
+
+1. **Keep the wrong item** + full refund + free shipping
+2. **Free upgrade** to express shipping on next order
+3. **Store credit** equal to 110% of affected items
+4. **Surprise gift** added to replacement order
+5. **VIP membership** for the next year
+
+---
+
+*Customize these templates with your specific policies and brand voice.*

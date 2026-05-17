@@ -1,0 +1,151 @@
+# Healthcare & Wellness Service Templates
+## BONUS - Industry-Specific Templates
+
+---
+
+## SITUATION 1: Appointment Rescheduling Confusion
+
+**Phone/Email Response:**
+> Hi [Patient Name],
+>
+> I apologize for the confusion regarding your appointment on [date]. This is not the experience you should have when counting on us for your care.
+>
+> I've personally confirmed your appointment for [new date/time], and I've set a reminder to contact you the day before.
+>
+> As an apology for the confusion, we'd like to offer:
+> • [Discount on next visit / Waived cancellation fee / Credit toward services]
+>
+> Please let me know if this new time works or if you need something different.
+>
+> Thank you for your understanding.
+>
+> - [Staff Member Name], [Practice Name]
+
+---
+
+## SITUATION 2: Billing Question/Discrepancy
+
+**Response:**
+> Dear [Patient Name],
+>
+> Thank you for bringing this billing discrepancy to our attention. I completely understand how confusing medical billing can be, and I apologize for any frustration this has caused.
+>
+> I've reviewed your account and here's what I found:
+>
+> [Explanation of charges]
+> [Reason for discrepancy]
+>
+> Here's what's being done:
+> • [Correction/adjustment being made]
+> • [Refund/credit applied if applicable]
+> • [New statement being sent]
+>
+> If you have any questions or need additional clarification, please don't hesitate to call our billing department at [phone] or email [email].
+>
+> Thank you for helping us maintain accurate records.
+>
+> Sincerely,
+> [Staff Name]
+
+---
+
+## SITUATION 3: Long Wait Time Complaint
+
+**In-Person Response:**
+> "I'm so sorry you've had to wait. Your time is just as valuable as ours, and we fell short today.
+>
+> I want to make this right. Here's what I'm doing:
+>
+> • [Acknowledging the wait time and reason if appropriate]
+> • [Offering immediate care or expedited service]
+> • [Scheduling your future visits with minimal wait]
+>
+> Thank you for your patience today. Please let us know how else we can help."
+
+---
+
+## SITUATION 4: Service Quality Concern
+
+**Response:**
+> Dear [Patient Name],
+>
+> Thank you for sharing your experience with us. We take patient feedback very seriously, and I'm genuinely sorry that your recent visit didn't meet your expectations.
+>
+> I want to personally look into what happened. Can you share more details so I can understand your experience?
+>
+> While I investigate, I want to offer you:
+> • A complimentary follow-up appointment to address any remaining concerns
+> • A direct line to speak with our [Practice Manager/Owner]
+> • [Other relevant compensation]
+>
+> Your feedback helps us improve the care we provide to all our patients. Please reach out to me directly at [phone] with any concerns.
+>
+> Thank you for helping us get better.
+>
+> - [Practice Manager Name]
+
+---
+
+## SITUATION 5: Insurance Coverage Issue
+
+**Response:**
+> Dear [Patient Name],
+>
+> I understand how frustrating it can be to discover coverage limitations, especially when you're focused on your health.
+>
+> I've reviewed your situation and here's what I found:
+>
+> [Explanation of insurance coverage]
+> [Why certain services weren't covered]
+>
+> Here's how we're working to help:
+>
+> • We're appealing to your insurance company on your behalf
+> • We're offering a [sliding scale/payment plan/discount] based on your situation
+> • We're providing documentation to support the medical necessity
+>
+> Please know that your health is our priority. Let's discuss what options work for you.
+>
+> Thank you for your patience.
+>
+> - [Staff Name]
+
+---
+
+## HEALTHCARE DO NOT SAY
+
+❌ "That's between you and your insurance"
+❌ "We don't make the rules"
+❌ "You should have asked about coverage first"
+❌ "Medical billing is complicated"
+❌ "We have many patients to see"
+
+✅ "I understand your frustration"
+✅ "Let me help you navigate this"
+✅ "Here's what we can do"
+✅ "I'll advocate for you"
+✅ "Your health is our priority"
+
+---
+
+## HEALTHCARE SERVICE RECOVERY
+
+1. **Waived co-pay** for the problematic visit
+2. **Complimentary follow-up** to address concerns
+3. **Extended appointment time** for comprehensive care
+4. **Direct patient advocate** line for ongoing issues
+5. **Written care plan** to ensure continuity
+
+---
+
+## HIPAA COMPLIANCE NOTE
+
+When responding to complaints, remember:
+- Never include specific medical details in written responses
+- Verify identity before discussing any patient information
+- Document all complaints and resolutions in medical records
+- Escalate to your compliance officer for any potential violations
+
+---
+
+*Customize these for your specific type of healthcare practice.*

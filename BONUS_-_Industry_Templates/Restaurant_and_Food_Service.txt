@@ -1,0 +1,147 @@
+# Restaurant & Food Service Templates
+## BONUS - Industry-Specific Templates
+
+---
+
+## SITUATION 1: Wrong Order Delivered
+
+**DM/Email Response:**
+> Hi [Name], I'm so sorry we got your order wrong! This is definitely not how we want you to experience our food.
+>
+> Here's what I'm doing right now:
+> • Sending the correct order immediately (on us)
+> • Credit of $[amount] to your account for the mix-up
+> • personally checking that your next order is perfect
+>
+> You can keep the wrong order - consider it our apology meal. Please reach out if you need anything else!
+>
+> - [Name], [Restaurant Name]
+
+---
+
+## SITUATION 2: Food Quality Issue
+
+**Response:**
+> Hi [Name],
+>
+> Thank you for letting us know about your experience with [dish name]. I'm genuinely sorry the quality wasn't what it should have been - that's not the standard we hold ourselves to.
+>
+> I want to make this right:
+>
+> Option A: We'd love to remake your dish and have it delivered fresh
+> Option B: Full credit/refund for tonight's order
+> Option C: [Other appropriate compensation]
+>
+> Please let me know what you'd prefer, and thank you for giving us feedback. It's how we get better.
+>
+> - [Name]
+
+---
+
+## SITUATION 3: Delivery Arrived Late/Cold
+
+**Response:**
+> Hi [Name],
+>
+> I'm so sorry your food arrived late and cold - that's not the experience you deserve from [Restaurant Name].
+>
+> We're refunding [amount/percentage] of your order as an apology. Your next order will be delivered with extra care - I'm personally monitoring it.
+>
+> If you'd like us to send a fresh order right now, just say the word!
+>
+> Thank you for your patience.
+>
+> - [Name]
+
+---
+
+## SITUATION 4: Allergic Reaction / Safety Concern
+
+**Response:**
+> Hi [Name],
+>
+> I am so sorry to hear about your reaction. Your safety is absolutely our top priority, and I'm taking this extremely seriously.
+>
+> Can you please share more details so we can investigate immediately? I want to understand exactly what happened.
+>
+> In the meantime, please seek any medical attention you need. We're prepared to cover any reasonable expenses related to this incident.
+>
+> I'm personally calling our kitchen to review our allergy protocols. We'll be in touch with what we find and what we're doing to prevent this.
+>
+> Please reach out to me directly at [phone] if you need anything urgently.
+>
+> - [Name], [Restaurant Name]
+
+---
+
+## SITUATION 5: Reservation No-Show / Long Wait
+
+**Response:**
+> Hi [Name],
+>
+> I'm so sorry about your experience at [Restaurant Name] yesterday. We fell short of the standard you should expect from us.
+>
+> To make it up to you:
+> • [Compensation offer - free dessert, discount, etc.]
+> • Priority reservations when you return
+> • I'll be here to personally greet you
+>
+> Would you give us another chance? We'd love to show you the experience you should have had.
+>
+> - [Name]
+
+---
+
+## SITUATION 6: Billing Error on Bill
+
+**Response:**
+> Hi [Name],
+>
+> You're absolutely right - that was an error on our end. Thank you for catching it!
+>
+> I've corrected your bill and [applied credit/refund]. You'll see the adjustment on [date].
+>
+> Please reach out if you notice anything else. Thanks for your attention to detail!
+>
+> - [Name]
+
+---
+
+## RESTAURANT-SPECIFIC DO NOT SAY
+
+❌ "The kitchen was busy"
+❌ "That's how it comes"
+❌ "You ordered that"
+❌ "We don't do refunds"
+❌ "Other customers didn't complain"
+
+✅ "I'm so sorry this happened"
+✅ "Here's what I'm doing right now"
+✅ "How can I make this better?"
+✅ "Please let me try again"
+✅ "I'll take care of this personally"
+
+---
+
+## SERVICE RECOVERY FOR RESTAURANTS
+
+1. **Complimentary remake** + free dessert on next visit
+2. **Full refund** + 20% off next order
+3. **Gift card** for amount spent + extra
+4. **Keep it free** - no charge for problematic meal
+5. **Manager's special treatment** - VIP service, personal note
+
+---
+
+## POST-RESOLUTION FOLLOW-UP
+
+> Hi [Name]! Just wanted to check in after your recent visit. I hope the [resolution] helped make things right.
+>
+> We'd love to have you back to show you what [Restaurant Name] is really about. Would you like me to make a reservation for you? First round of drinks is on us.
+>
+> Thanks again for your patience.
+> - [Name]
+
+---
+
+*Use these templates for delivery, dine-in, and catering complaints.*
